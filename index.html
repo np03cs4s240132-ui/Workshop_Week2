@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Binayak Ghising | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Centered Background Video (Original Size) -->
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="D:\downloads\3rd sem\fullStack\cw\week2\Portfolio\drake.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Background Audio (MP3) -->
+  <audio id="bg-audio" loop preload="auto">
+    <source src="D:\downloads\3rd sem\fullStack\cw\week2\Portfolio\shotforme.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Sound Toggle Button -->
+  <button id="sound-toggle" class="sound-btn" aria-label="Toggle background sound">
+    🔉
+  </button>
+
+  <header>
+    <nav>
+      <div class="nav-brand">Binayak Ghising</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Toggle navigation" id="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About</h2>
+      <p>My name is Binayak Ghising.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <div class="skill-item">Cooking</div>
+        <div class="skill-item">Fashion Designer</div>
+        <div class="skill-item">Web Designer</div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="D:\downloads\3rd sem\fullStack\cw\week2\Portfolio\sondertat.jpg" alt="Project 1">
+        </div>
+        <div class="project-card">
+          <img src="D:\downloads\3rd sem\fullStack\cw\week2\Portfolio\sondertat.jpg" alt="Project 2">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+        <div class="form-message" id="formMessage"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Binayak Ghising</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
